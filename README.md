@@ -46,7 +46,7 @@ Los casos empresariales se describen sin datos identificables; no se publica có
 | [Fénix SQL Lab](https://github.com/felipe-cloud-IT/fenix-sql-lab) | Aplicación Flask + SQLite con editor SQL de solo lectura para ejercicios con datos ficticios | Laboratorio publicado; comprobar cada versión antes de considerarla cerrada |
 | [Fénix Infra Lab](https://github.com/felipe-cloud-IT/fenix-infra-lab) | Diseño de laboratorio ficticio Debian, Samba AD, DNS y Windows | Diseño y documentación inicial; implementación y pruebas pendientes según su README |
 | [Forage Datacom](https://github.com/felipe-cloud-IT/forage-datacom) | Repositorio introductorio de cloud y DevOps | Material público breve |
-| [Glosario Fénix Azure](https://felipe-cloud-it.github.io/felipe-cloud-journey/glosario-azure.html) | Herramienta educativa de consulta y práctica | Recurso complementario |
+| [Glosario Técnico Fénix](https://felipe-cloud-it.github.io/felipe-cloud-journey/glosario-azure.html) | Consulta bilingüe de Azure, Python y ciberseguridad | Recurso complementario |
 
 ## Cómo documento el trabajo
 
