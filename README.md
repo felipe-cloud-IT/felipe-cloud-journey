@@ -2,7 +2,7 @@
 
 **Especialista en Infraestructura TI, Automatización y Soluciones Tecnológicas | Windows y Linux | Redes | Continuidad operacional**
 
-Profesional con más de 30 años de trayectoria en TI, especializado en administración de infraestructura, redes, sistemas Windows y Linux, automatización de procesos y continuidad operacional. Transformo necesidades empresariales en soluciones funcionales, seguras y verificables. Mi enfoque se centra en comprender la causa raíz y comprobar los resultados.
+Profesional de TI con sólida trayectoria, especializado en administración de infraestructura, redes, sistemas Windows y Linux, automatización de procesos y continuidad operacional. Transformo necesidades empresariales en soluciones funcionales, seguras y verificables. Mi enfoque se centra en comprender la causa raíz y comprobar los resultados.
 
 ## Portafolio web
 
@@ -80,7 +80,7 @@ No publico información privada de clientes o empleadores, credenciales, nombres
 ---
 ## English professional overview
 
-IT professional with more than 30 years in technology, focused on infrastructure, technical support, networks, Windows/Linux systems, automation and service continuity. Currently preparing for Microsoft Azure AZ-104 through training and labs; no Azure certification claimed.
+Experienced IT professional focused on infrastructure, technical support, networks, Windows/Linux systems, automation and service continuity. Currently preparing for Microsoft Azure AZ-104 through training and labs; no Azure certification claimed.
 
 - [English portfolio](https://felipe-cloud-it.github.io/felipe-cloud-journey/en.html): experience, education and case study summaries.
 - [Fénix Infra Lab](https://github.com/felipe-cloud-IT/fenix-infra-lab): documented fictional infrastructure and reproducible procedures, full laboratory execution pending.
