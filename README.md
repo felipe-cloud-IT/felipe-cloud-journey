@@ -2,11 +2,11 @@
 
 **Especialista en Infraestructura TI, Automatización y Soluciones Tecnológicas | Windows y Linux | Redes | Continuidad operacional**
 
-Profesional TI especializado en administración de infraestructura, redes, sistemas Windows y Linux, automatización de procesos y continuidad operacional. Transformo necesidades empresariales en soluciones funcionales, seguras y verificables. Mi enfoque se centra en comprender la causa raíz y comprobar los resultados.
+Profesional con más de 30 años de trayectoria en TI, especializado en administración de infraestructura, redes, sistemas Windows y Linux, automatización de procesos y continuidad operacional. Transformo necesidades empresariales en soluciones funcionales, seguras y verificables. Mi enfoque se centra en comprender la causa raíz y comprobar los resultados.
 
 ## Portafolio web
 
-**[Ver mi portafolio profesional](https://felipe-cloud-it.github.io/felipe-cloud-journey/)**
+**[Portafolio en español](https://felipe-cloud-it.github.io/felipe-cloud-journey/) · [English portfolio](https://felipe-cloud-it.github.io/felipe-cloud-journey/en.html)**
 
 La página principal de GitHub Pages es una presentación profesional. Los recursos educativos son proyectos complementarios y no reemplazan el portafolio.
 
@@ -22,7 +22,26 @@ La página principal de GitHub Pages es una presentación profesional. Los recur
 
 ## Formación universitaria
 
-Ingeniería en Computación e Informática, mención Redes e Infraestructura — matriculado, ingreso 2026.
+Ingeniería en Computación e Informática, modalidad Advance Online, Universidad Gabriela Mistral — matrícula confirmada, ingreso previsto marzo de 2027.
+
+## Formación acreditada y en curso
+
+| Acreditación | Estado |
+| --- | --- |
+| Google IT Support Professional Certificate | Certificado profesional, 10/09/2026 |
+| Cisco Network Technician Career Path Exam | Curso/examen de ruta, 29/06/2026 (no CCNA ni CCST) |
+| Cisco Networking Basics | Certificado de curso, 29/06/2026 |
+| Cisco Introduction to Cybersecurity | Certificado de curso, 06/07/2026 |
+| Microsoft/Netec Azure Administrator AZ-104T00 | Diploma de formación, 03/08/2026; examen AZ-104 pendiente |
+| SENCE–AIEP Ciberseguridad Operativa y Defensa de Activos | Diplomado en curso |
+
+Documentación respaldada por confirmaciones de emisores y registro académico. Sin publicar documentos privados.
+
+## Tres casos profesionales prioritarios
+
+1. [Automatización de importaciones](https://felipe-cloud-it.github.io/felipe-cloud-journey/caso-importaciones.html): aplicación operativa, flujo y arquitectura documentados.
+2. [Infraestructura y evolución híbrida](https://felipe-cloud-it.github.io/felipe-cloud-journey/caso-infraestructura.html): infraestructura Linux propia, laboratorio Samba AD y formación/diseño Azure separados.
+3. [Continuidad y recuperación](https://felipe-cloud-it.github.io/felipe-cloud-journey/caso-continuidad.html): recuperación real de servicio y prueba de restauración de equipo con datos sintéticos, diferenciadas.
 
 ## Soluciones aplicadas
 
@@ -44,8 +63,8 @@ Los casos empresariales se describen sin datos identificables; no se publica có
 | Proyecto | Alcance documentado | Estado |
 | --- | --- | --- |
 | [Fénix SQL Lab](https://github.com/felipe-cloud-IT/fenix-sql-lab) | Aplicación Flask + SQLite con editor SQL de solo lectura para ejercicios con datos ficticios | Laboratorio publicado; comprobar cada versión antes de considerarla cerrada |
-| [Fénix Infra Lab](https://github.com/felipe-cloud-IT/fenix-infra-lab) | Diseño de laboratorio ficticio Debian, Samba AD, DNS y Windows | Diseño y documentación inicial; implementación y pruebas pendientes según su README |
-| [Forage Datacom](https://github.com/felipe-cloud-IT/forage-datacom) | Repositorio introductorio de cloud y DevOps | Material público breve |
+| [Fénix Infra Lab](https://github.com/felipe-cloud-IT/fenix-infra-lab) | Diseño de laboratorio ficticio Debian, Samba AD, DNS y Windows | Diseño y guía reproducible documentados; ejecución integral pendiente según el README |
+| [Forage Datacom](https://github.com/felipe-cloud-IT/forage-datacom) | Repositorio introductorio de cloud y DevOps | Documentación bilingüe de alcance formativo; evidencias pendientes |
 | [Glosario Técnico Fénix](https://felipe-cloud-it.github.io/felipe-cloud-journey/glosario-azure.html) | Consulta bilingüe de Azure, Python y ciberseguridad | Recurso complementario |
 
 ## Cómo documento el trabajo
@@ -59,4 +78,18 @@ No publico información privada de clientes o empleadores, credenciales, nombres
 [Perfil de GitHub](https://github.com/felipe-cloud-IT)
 
 ---
-*Última revisión de esta presentación: noviembre de 2026.*
+## English professional overview
+
+IT professional with more than 30 years in technology, focused on infrastructure, technical support, networks, Windows/Linux systems, automation and service continuity. Currently preparing for Microsoft Azure AZ-104 through training and labs; no Azure certification claimed.
+
+- [English portfolio](https://felipe-cloud-it.github.io/felipe-cloud-journey/en.html): experience, education and case study summaries.
+- [Fénix Infra Lab](https://github.com/felipe-cloud-IT/fenix-infra-lab): documented fictional infrastructure and reproducible procedures, full laboratory execution pending.
+- [Fénix SQL Lab](https://github.com/felipe-cloud-IT/fenix-sql-lab): Flask/SQLite learning application using synthetic data.
+- [Technical glossary](https://felipe-cloud-it.github.io/felipe-cloud-journey/glosario-azure.html): bilingual learning resource.
+
+Professional certificate: Google IT Support (2026). Cisco course/path completions include Networking Basics, Network Technician Career Path Exam and Introduction to Cybersecurity. Microsoft/Netec Azure Administrator AZ-104T00 training diploma (2026). SENCE–AIEP cybersecurity diploma in progress. UGM Computer Science and Informatics Engineering, Advance Online, enrollment confirmed for expected March 2027 start.
+
+Public profile: [GitHub](https://github.com/felipe-cloud-IT). Case studies distinguish real operation, training and unexecuted laboratory designs. Private evidence is not published.
+
+---
+*Última revisión / Last reviewed: 29 December 2026.*
